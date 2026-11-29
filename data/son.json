@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-28T21:56:30.510Z",
+  "updated_at": "2026-11-29T11:09:59.194Z",
   "lafc": {
     "team_id": "18966",
     "team_name": "LAFC",
@@ -21,10 +21,10 @@
     "goal_diff_display": "+12",
     "recent_form": [
       "D",
-      "D",
       "L",
       "L",
-      "L"
+      "L",
+      "W"
     ]
   },
   "son": {
@@ -55,21 +55,21 @@
     "league_assist_rank": null
   },
   "last_match": {
-    "match_id": "401933728",
-    "date": "2026-11-24T01:15Z",
-    "date_kst": "2026-11-24T10:15:00.000Z",
-    "kst_display": "11월 24일 (화) 오전 10:15",
+    "match_id": "401933726",
+    "date": "2026-11-29T01:30Z",
+    "date_kst": "2026-11-29T10:30:00.000Z",
+    "kst_display": "11월 29일 (일) 오전 10:30",
     "competition": "MLS Regular Season",
     "round": "",
-    "home": false,
+    "home": true,
     "opponent_id": "21812",
     "opponent_name": "St. Louis CITY SC",
     "opponent_short": "St. Louis",
     "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-    "home_score": 3,
-    "away_score": 2,
-    "result": "L",
-    "venue": "Energizer Park",
+    "home_score": 4,
+    "away_score": 1,
+    "result": "W",
+    "venue": "BMO Stadium",
     "son_played": false,
     "son_minutes": 0,
     "son_goals": 0,

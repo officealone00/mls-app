@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-28T21:56:15.322Z",
+  "updated_at": "2026-11-29T11:09:44.118Z",
   "schedule": {
     "182": {
       "last": {
@@ -42,11 +42,11 @@
           "goals_for": 66,
           "goals_against": 52,
           "recent_form": [
-            "L",
             "D",
             "L",
             "W",
-            "L"
+            "L",
+            "W"
           ]
         }
       }
@@ -91,11 +91,11 @@
           "goals_for": 66,
           "goals_against": 52,
           "recent_form": [
-            "L",
             "D",
             "L",
             "W",
-            "L"
+            "L",
+            "W"
           ]
         }
       }
@@ -151,19 +151,19 @@
     },
     "185": {
       "last": {
-        "match_id": "401933732",
-        "date": "2026-11-21T21:00Z",
-        "date_kst": "2026-11-22T06:00:00.000Z",
-        "kst_display": "11월 22일 (일) 오전 6:00",
-        "home": true,
+        "match_id": "401933721",
+        "date": "2026-11-29T04:00Z",
+        "date_kst": "2026-11-29T13:00:00.000Z",
+        "kst_display": "11월 29일 (일) 오후 1:00",
+        "home": false,
         "opponent_id": "9723",
         "opponent_name": "Portland Timbers",
         "opponent_short": "Portland",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9723.png",
-        "home_score": 3,
-        "away_score": 0,
-        "result": "W",
-        "venue": "Toyota Stadium",
+        "home_score": 2,
+        "away_score": 2,
+        "result": "D",
+        "venue": "Providence Park",
         "round": ""
       },
       "next": {
@@ -289,28 +289,28 @@
           "recent_form": [
             "L",
             "L",
-            "L",
             "W",
-            "W"
+            "W",
+            "L"
           ]
         }
       }
     },
     "189": {
       "last": {
-        "match_id": "401933733",
-        "date": "2026-11-21T19:00Z",
-        "date_kst": "2026-11-22T04:00:00.000Z",
-        "kst_display": "11월 22일 (일) 오전 4:00",
-        "home": true,
+        "match_id": "401933723",
+        "date": "2026-11-28T21:30Z",
+        "date_kst": "2026-11-29T06:30:00.000Z",
+        "kst_display": "11월 29일 (일) 오전 6:30",
+        "home": false,
         "opponent_id": "10739",
         "opponent_name": "Philadelphia Union",
         "opponent_short": "Philadelphia",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png",
-        "home_score": 2,
+        "home_score": 1,
         "away_score": 0,
-        "result": "W",
-        "venue": "Gillette Stadium",
+        "result": "L",
+        "venue": "Subaru Park",
         "round": ""
       },
       "next": {
@@ -437,8 +437,8 @@
             "W",
             "W",
             "W",
-            "W",
-            "L"
+            "L",
+            "D"
           ]
         }
       }
@@ -690,19 +690,19 @@
     },
     "9723": {
       "last": {
-        "match_id": "401933732",
-        "date": "2026-11-21T21:00Z",
-        "date_kst": "2026-11-22T06:00:00.000Z",
-        "kst_display": "11월 22일 (일) 오전 6:00",
-        "home": false,
+        "match_id": "401933721",
+        "date": "2026-11-29T04:00Z",
+        "date_kst": "2026-11-29T13:00:00.000Z",
+        "kst_display": "11월 29일 (일) 오후 1:00",
+        "home": true,
         "opponent_id": "185",
         "opponent_name": "FC Dallas",
         "opponent_short": "Dallas",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/185.png",
-        "home_score": 3,
-        "away_score": 0,
-        "result": "L",
-        "venue": "Toyota Stadium",
+        "home_score": 2,
+        "away_score": 2,
+        "result": "D",
+        "venue": "Providence Park",
         "round": ""
       },
       "next": {
@@ -837,19 +837,19 @@
     },
     "10739": {
       "last": {
-        "match_id": "401933733",
-        "date": "2026-11-21T19:00Z",
-        "date_kst": "2026-11-22T04:00:00.000Z",
-        "kst_display": "11월 22일 (일) 오전 4:00",
-        "home": false,
+        "match_id": "401933723",
+        "date": "2026-11-28T21:30Z",
+        "date_kst": "2026-11-29T06:30:00.000Z",
+        "kst_display": "11월 29일 (일) 오전 6:30",
+        "home": true,
         "opponent_id": "189",
         "opponent_name": "New England Revolution",
         "opponent_short": "New England",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-        "home_score": 2,
+        "home_score": 1,
         "away_score": 0,
-        "result": "L",
-        "venue": "Gillette Stadium",
+        "result": "W",
+        "venue": "Subaru Park",
         "round": ""
       },
       "next": {
@@ -925,10 +925,10 @@
           "goals_against": 47,
           "recent_form": [
             "W",
+            "L",
+            "L",
             "W",
-            "L",
-            "L",
-            "W"
+            "L"
           ]
         }
       }
@@ -1022,10 +1022,10 @@
           "goals_for": 71,
           "goals_against": 25,
           "recent_form": [
-            "W",
             "D",
             "W",
             "W",
+            "L",
             "L"
           ]
         }
@@ -1033,19 +1033,19 @@
     },
     "18267": {
       "last": {
-        "match_id": "401933731",
-        "date": "2026-11-22T21:00Z",
-        "date_kst": "2026-11-23T06:00:00.000Z",
-        "kst_display": "11월 23일 (월) 오전 6:00",
-        "home": false,
+        "match_id": "401933722",
+        "date": "2026-11-28T23:30Z",
+        "date_kst": "2026-11-29T08:30:00.000Z",
+        "kst_display": "11월 29일 (일) 오전 8:30",
+        "home": true,
         "opponent_id": "18986",
         "opponent_name": "Nashville SC",
         "opponent_short": "Nashville",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18986.png",
-        "home_score": 0,
-        "away_score": 1,
+        "home_score": 1,
+        "away_score": 0,
         "result": "W",
-        "venue": "GEODIS Park",
+        "venue": "TQL Stadium",
         "round": ""
       },
       "next": {
@@ -1131,19 +1131,19 @@
     },
     "18966": {
       "last": {
-        "match_id": "401933728",
-        "date": "2026-11-24T01:15Z",
-        "date_kst": "2026-11-24T10:15:00.000Z",
-        "kst_display": "11월 24일 (화) 오전 10:15",
-        "home": false,
+        "match_id": "401933726",
+        "date": "2026-11-29T01:30Z",
+        "date_kst": "2026-11-29T10:30:00.000Z",
+        "kst_display": "11월 29일 (일) 오전 10:30",
+        "home": true,
         "opponent_id": "21812",
         "opponent_name": "St. Louis CITY SC",
         "opponent_short": "St. Louis",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-        "home_score": 3,
-        "away_score": 2,
-        "result": "L",
-        "venue": "Energizer Park",
+        "home_score": 4,
+        "away_score": 1,
+        "result": "W",
+        "venue": "BMO Stadium",
         "round": ""
       },
       "next": {
@@ -1180,19 +1180,19 @@
     },
     "18986": {
       "last": {
-        "match_id": "401933731",
-        "date": "2026-11-22T21:00Z",
-        "date_kst": "2026-11-23T06:00:00.000Z",
-        "kst_display": "11월 23일 (월) 오전 6:00",
-        "home": true,
+        "match_id": "401933722",
+        "date": "2026-11-28T23:30Z",
+        "date_kst": "2026-11-29T08:30:00.000Z",
+        "kst_display": "11월 29일 (일) 오전 8:30",
+        "home": false,
         "opponent_id": "18267",
         "opponent_name": "FC Cincinnati",
         "opponent_short": "Cincinnati",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png",
-        "home_score": 0,
-        "away_score": 1,
+        "home_score": 1,
+        "away_score": 0,
         "result": "L",
-        "venue": "GEODIS Park",
+        "venue": "TQL Stadium",
         "round": ""
       },
       "next": {
@@ -1267,9 +1267,9 @@
           "goals_for": 67,
           "goals_against": 75,
           "recent_form": [
-            "D",
             "W",
             "L",
+            "W",
             "W",
             "W"
           ]
@@ -1316,11 +1316,11 @@
           "goals_for": 62,
           "goals_against": 51,
           "recent_form": [
-            "W",
             "L",
             "D",
             "W",
-            "W"
+            "W",
+            "D"
           ]
         }
       }
@@ -1376,19 +1376,19 @@
     },
     "21812": {
       "last": {
-        "match_id": "401933728",
-        "date": "2026-11-24T01:15Z",
-        "date_kst": "2026-11-24T10:15:00.000Z",
-        "kst_display": "11월 24일 (화) 오전 10:15",
-        "home": true,
+        "match_id": "401933726",
+        "date": "2026-11-29T01:30Z",
+        "date_kst": "2026-11-29T10:30:00.000Z",
+        "kst_display": "11월 29일 (일) 오전 10:30",
+        "home": false,
         "opponent_id": "18966",
         "opponent_name": "LAFC",
         "opponent_short": "LAFC",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-        "home_score": 3,
-        "away_score": 2,
-        "result": "W",
-        "venue": "Energizer Park",
+        "home_score": 4,
+        "away_score": 1,
+        "result": "L",
+        "venue": "BMO Stadium",
         "round": ""
       },
       "next": {
@@ -1464,10 +1464,10 @@
           "goals_against": 40,
           "recent_form": [
             "D",
-            "D",
             "L",
             "L",
-            "L"
+            "L",
+            "W"
           ]
         }
       }
