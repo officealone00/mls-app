@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-06T22:08:36.909Z",
+  "updated_at": "2026-12-07T12:17:32.600Z",
   "eastern": [
     {
       "rank": 1,
@@ -405,11 +405,11 @@
       "goal_diff_display": "+11",
       "points": 58,
       "recent_form": [
-        "L",
         "D",
         "W",
         "W",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -429,10 +429,10 @@
       "goal_diff_display": "+11",
       "points": 54,
       "recent_form": [
-        "L",
         "W",
         "W",
         "L",
+        "W",
         "W"
       ]
     },
@@ -453,11 +453,11 @@
       "goal_diff_display": "+6",
       "points": 52,
       "recent_form": [
-        "W",
         "L",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
