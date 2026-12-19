@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-18T23:58:17.145Z",
+  "updated_at": "2026-12-19T08:45:05.545Z",
   "schedule": {
     "182": {
       "last": {
@@ -298,19 +298,19 @@
     },
     "189": {
       "last": {
-        "match_id": "401938766",
-        "date": "2026-12-12T23:30Z",
-        "date_kst": "2026-12-13T08:30:00.000Z",
-        "kst_display": "12월 13일 (일) 오전 8:30",
-        "home": true,
-        "opponent_id": "21300",
-        "opponent_name": "Charlotte FC",
-        "opponent_short": "Charlotte",
-        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
-        "home_score": 2,
+        "match_id": "401938809",
+        "date": "2026-12-19T02:00Z",
+        "date_kst": "2026-12-19T11:00:00.000Z",
+        "kst_display": "12월 19일 (토) 오전 11:00",
+        "home": false,
+        "opponent_id": "9727",
+        "opponent_name": "Vancouver Whitecaps",
+        "opponent_short": "Vancouver",
+        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
+        "home_score": 1,
         "away_score": 0,
-        "result": "W",
-        "venue": "Gillette Stadium",
+        "result": "L",
+        "venue": "BC Place",
         "round": ""
       },
       "next": {
@@ -788,16 +788,16 @@
     },
     "9727": {
       "last": {
-        "match_id": "401938810",
-        "date": "2026-12-13T02:00Z",
-        "date_kst": "2026-12-13T11:00:00.000Z",
-        "kst_display": "12월 13일 (일) 오전 11:00",
+        "match_id": "401938809",
+        "date": "2026-12-19T02:00Z",
+        "date_kst": "2026-12-19T11:00:00.000Z",
+        "kst_display": "12월 19일 (토) 오전 11:00",
         "home": true,
-        "opponent_id": "21812",
-        "opponent_name": "St. Louis CITY SC",
-        "opponent_short": "St. Louis",
-        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-        "home_score": 2,
+        "opponent_id": "189",
+        "opponent_name": "New England Revolution",
+        "opponent_short": "New England",
+        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+        "home_score": 1,
         "away_score": 0,
         "result": "W",
         "venue": "BC Place",
@@ -924,11 +924,11 @@
           "goals_for": 55,
           "goals_against": 47,
           "recent_form": [
-            "W",
             "L",
             "W",
             "W",
-            "W"
+            "W",
+            "L"
           ]
         }
       }

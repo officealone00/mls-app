@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-18T23:58:17.132Z",
+  "updated_at": "2026-12-19T08:45:05.537Z",
   "eastern": [
     {
       "rank": 1,
@@ -67,11 +67,11 @@
       "goal_diff_display": "+8",
       "points": 58,
       "recent_form": [
-        "W",
         "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
