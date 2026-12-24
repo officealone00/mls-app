@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-24T09:35:35.619Z",
+  "updated_at": "2026-12-24T20:21:19.732Z",
   "lafc": {
     "team_id": "18966",
     "team_name": "LAFC",
@@ -92,7 +92,7 @@
     "opponent_short": "San Diego",
     "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22529.png",
     "venue": "",
-    "days_until": 60,
+    "days_until": 59,
     "preview": ""
   }
 }
